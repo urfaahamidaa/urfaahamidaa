@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Saya</title>
+    <link rel="stylesheet" href="urfa.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <button id="theme-toggle" class="btn-toggle">🌙 Dark Mode</button>
+        <span class="logo">Profil Saya</span>
+        <ul class="nav-links">
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#hobi">Hobi</a></li>
+          <li><a href="#kontak-form">Pesan</a></li>
+          <li><a href="#footer">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="tentang" class="hero">
+        <img src="img/foto.jpeg" alt="Foto Profil" class="foto-profil" />
+        <div class="info">
+          <h1>I'm <span id="typing" class="typing-text"></span></h1>
+          <h4 class="jurusan">Teknologi Informasi</h4>
+          <p>
+            An IT student with a keen interest in programming . Beyond developing technical skills, I am deeply inspired by the world of cinematography, which drives my creative work in video editing. I am committed to
+            creating inclusive technological innovations that provide meaningful benefits to a wide community."
+          </p>
+        </div>
+      </section>
+
+      <section id="hobi" class="section">
+        <h2>Hobi & Minat</h2>
+        <div class="grid-hobi">
+          <div class="kartu-hobi">
+            <h3 class="kartu-judul">Menonton</h3>
+            <p>Menyukai karya sinematografi , terutama drama dan film yang memiliki visual estetik Absolute cinema.</p>
+          </div>
+
+          <div class="kartu-hobi">
+            <h3 class="kartu-judul">Editing Video</h3>
+            <p>senang bereksperimen dengan teknik motion graphics, transisi halus, dan sinkronisasi audio untuk menciptakan narasi visual yang menarik, terutama dalam lingkup sinematografi</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section id="kontak-form" class="section">
+        <h2>Kirim Pesan</h2>
+        <div class="form-container">
+            <form id="contactForm">
+            <div class="form-group">
+                <input type="text" id="nama" placeholder="Nama Anda" />
+            </div>
+            <div class="form-group">
+                <input type="email" id="email" placeholder="Email (contoh@mail.com)" />
+            </div>
+            <div class="form-group">
+                <textarea id="pesan" rows="4" placeholder="Pesan Anda"></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Kirim Pesan</button>
+            </form>
+            <p id="form-status" style="margin-top: 10px; font-weight: bold;"></p>
+        </div>
+        </section>
+
+    <footer id="footer" class="footer">
+      <div class="footer-content">
+        <h3>Hubungi Saya</h3>
+        <div class="kontak-wrapper">
+          <a href="https://wa.me/6281234567890" class="kontak-item" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            <span>+62 812-3456-7890</span>
+          </a>
+          <span class="pemisah">|</span>
+          <a href="mailto:urfahamida25@gmail.com" class="kontak-item">
+            <i class="far fa-envelope"></i>
+            <span>urfahamida25@gmail.com</span>
+          </a>
+        </div>
+        <div class="footer-sosmed">
+          <a href="https://www.instagram.com/upazhxw/" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/urfa-huurun-hamida-79b0a023a/" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/urfaahamidaa" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.youtube.com/@upazhxw2006" title="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+        </div>
+      </div>
+    </footer>
+    <script src="scripr.js"></script>
+  </body>
+</html>
